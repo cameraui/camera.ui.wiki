@@ -14,6 +14,8 @@ Sidebar
     - [[Camera MQTT Config]]
     - [[Camera Videoanalysis Config]]
 
+- [[Videoanalysis]]
+
 - [[FAQ]]
 
 - [[SSL]]

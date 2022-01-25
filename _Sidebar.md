@@ -1,21 +1,27 @@
 Sidebar
 
 - [[Installation]]
-
 - [[Config]]
-  - [[Interface Config]]
+  - [[General Config]]
   - [[Options Config]]
   - [[SSL Config]]
-  - [[MQTT Config]]
   - [[HTTP Config]]
+  - [[SMTP Config]]
+  - [[MQTT Config]]
+  - [[FTP Config]]
   - [[Cameras Config]]
+    - [[Camera SMTP Config]]
+    - [[Camera MQTT Config]]
+    - [[Camera Videoanalysis Config]]
+
+- [[FAQ]]
 
 - [[SSL]]
 
 - [[FFmpeg]]
 
-- [[FAQ]]
-
 - [[Debug]]
+
+- [[Tested Camera Configurations]]
 
 - [[Test Upcoming Changes]]
